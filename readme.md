@@ -1,3 +1,5 @@
+
+
 # 微信群成员分析工具
 
 ## 项目简介
@@ -62,7 +64,7 @@ wx-member-tool/
 ## 使用方法
 
 1. **启动程序**  
-   运行 `python launcher.py.py`，或双击打包好的 exe 文件。
+   运行 `python launcher.py`，或双击打包好的 exe 文件。
 
 2. **主界面说明**
 
